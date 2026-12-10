@@ -1,12 +1,12 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:161B33,100:00C9A7&height=200&section=header&text=S%20V%20YASHWANTH&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Software%20Development%20%7C%20Cybersecurity&descAlignY=58&descSize=17" width="100%" alt="Profile Header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:161B33,100:00C9A7&height=200&section=header&text=S%20V%20YASHWANTH&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Web%20Development%20%7C%20Java%20Backend%20Development&descAlignY=58&descSize=17" width="100%" alt="Profile Header"/>
 
 # Hi, I'm S V Yashwanth 👋
 
-### Computer Science Undergraduate | Software Development | Cybersecurity
+### Computer Science Undergraduate | Web Development | Java Backend Enthusiast
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=00C9A7&center=true&vCenter=true&width=650&lines=Software+Development+Enthusiast;Exploring+Cybersecurity+%26+GRC;Interested+in+DevSecOps+%26+Cloud;Continuously+Learning+%7C+Building+%7C+Evolving" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=00C9A7&center=true&vCenter=true&width=650&lines=Web+Development+Enthusiast;Java+Backend+Development;Exploring+DevSecOps+%26+Cloud;Continuously+Learning+%7C+Building+%7C+Evolving" alt="Typing SVG"/>
 
 <br/>
 
@@ -22,11 +22,11 @@
 
 I'm **Seshagiri Venkata Yashwanth**, currently pursuing **B.Tech in Computer Science and Engineering at [Andhra University College of Engineering (AUCE), Visakhapatnam](https://www.andhrauniversity.edu.in/)**.
 
-I have a keen interest in **Software Development and Cybersecurity**, with a particular aspiration towards **Governance, Risk, and Compliance (GRC)** roles.
+I'm passionate about **Web Development and Java Backend Development**, with a keen interest in building functional, scalable, and user-friendly applications.
 
-I'm passionate about understanding technology, strengthening my technical foundations, and continuously developing my skills through learning and hands-on exploration.
+I enjoy exploring programming concepts, strengthening my problem-solving abilities, and understanding how modern web applications work behind the scenes.
 
-My secondary interests include **DevSecOps and Cloud Computing**, particularly the intersection of software engineering, infrastructure, and security.
+My secondary interests include **DevSecOps and Cloud Computing**, particularly the intersection of software engineering, infrastructure, and deployment.
 
 > *Continuously learning, evolving, improving, and building.*
 
@@ -35,9 +35,10 @@ My secondary interests include **DevSecOps and Cloud Computing**, particularly t
 ## 🚀 A Little More About Me
 
 - 🎓 Pursuing B.Tech in Computer Science and Engineering at AUCE, Visakhapatnam.
-- 💻 Interested in Software Development and programming.
-- 🔐 Exploring Cybersecurity, particularly Governance, Risk, and Compliance (GRC).
-- ☁️ Secondary interests in DevSecOps and Cloud Computing.
+- 🌐 Interested in Web Development and building responsive websites.
+- ☕ Enthusiastic about Java and Backend Development.
+- 💻 Exploring software engineering and application development.
+- ☁️ Interested in DevSecOps and Cloud Computing.
 - 🐧 Interested in Linux and computer systems.
 - 🧠 Building a strong foundation in Core Computer Science.
 - 🌱 Continuously learning, experimenting, and improving.
@@ -49,44 +50,51 @@ My secondary interests include **DevSecOps and Cloud Computing**, particularly t
 ### Programming Languages
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,c,java" alt="Python, C and Java"/>
+  <img src="https://skillicons.dev/icons?i=java,python,c" alt="Java, Python and C"/>
 </p>
 
 ### Web Technologies
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css" alt="HTML and CSS"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS and JavaScript"/>
+</p>
+
+### Backend Development
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,spring,mysql" alt="Java, Spring Boot and MySQL"/>
 </p>
 
 ### Tools & Platforms
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=github,linux,vscode" alt="GitHub, Linux and VS Code"/>
+  <img src="https://skillicons.dev/icons?i=github,git,linux,vscode,idea" alt="GitHub, Git, Linux, VS Code and IntelliJ IDEA"/>
 </p>
 
 ### Core Computer Science
 
 - Object-Oriented Programming (OOP)
-- Data Structures
+- Data Structures and Algorithms
 - Operating Systems (OS)
 - Computer Organization and Architecture (COA)
+- Database Management Systems (DBMS)
 - IT Essentials
 
 ---
 
 ## 🎯 Areas of Interest
 
-### 💻 Software Development
+### 🌐 Web Development
 
-Interested in programming, software engineering fundamentals, application development, and building practical solutions to real-world problems.
+Interested in creating responsive, interactive, and user-friendly websites using modern web technologies. Exploring frontend development and the fundamentals of full-stack development.
 
-### 🔐 Cybersecurity & GRC
+### ☕ Java Backend Development
 
-Interested in understanding cybersecurity principles, security governance, risk assessment, compliance, and organizational security practices.
+Enthusiastic about Java programming, object-oriented design, backend application development, REST APIs, database integration, and exploring Spring Boot.
 
 ### ☁️ DevSecOps & Cloud Computing
 
-Exploring the integration of security into software development workflows, alongside cloud infrastructure and secure deployment practices.
+Exploring cloud infrastructure, deployment workflows, development automation, and the integration of security into software development practices.
 
 ---
 
@@ -94,12 +102,10 @@ Exploring the integration of security into software development workflows, along
 
 - Learn the fundamentals before chasing trends.
 - Build practical solutions through hands-on experience.
-- Understand the security implications of technology.
+- Write clean, maintainable, and efficient code.
+- Strengthen problem-solving and logical thinking.
 - Stay adaptable in an evolving technical landscape.
 - Improve consistently through curiosity and experimentation.
-
----
-
 
 ---
 
@@ -125,7 +131,7 @@ I'm always open to connecting with like-minded individuals, exchanging ideas, le
 
 <br/><br/>
 
-### "Stay curious. Stay secure. Keep building."
+### "Stay curious. Keep learning. Keep building."
 
 *Thanks for visiting my profile!*
 
