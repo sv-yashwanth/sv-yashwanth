@@ -1,4 +1,5 @@
- <div align="center">
+
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:161B33,100:00C9A7&height=200&section=header&text=S%20V%20YASHWANTH&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Web%20Development%20%7C%20Java%20Backend%20Development&descAlignY=58&descSize=17" width="100%" alt="Profile Header"/>
 
@@ -56,13 +57,13 @@ My secondary interests include **DevSecOps and Cloud Computing**, particularly t
 ### Web Technologies
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS and JavaScript"/>
+  <img src="https://skillicons.dev/icons?i=html,css" alt="HTML and CSS"/>
 </p>
 
-### Backend Development
+### Frontend / Web Development
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,spring,mysql" alt="Java, Spring Boot and MySQL"/>
+  <img src="https://skillicons.dev/icons?i=html,css" alt="HTML and CSS"/>
 </p>
 
 ### Tools & Platforms
