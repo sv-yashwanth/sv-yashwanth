@@ -26,7 +26,7 @@ I'm passionate about **Web Development and Java Backend Development**, with a ke
 
 I enjoy exploring programming concepts, strengthening my problem-solving abilities, and understanding how modern web applications work behind the scenes.
 
-My secondary interests include **DevSecOps and Cloud Computing**, particularly the intersection of software engineering, infrastructure, and deployment.
+My secondary interests include **DevOps and Cloud Computing**, particularly the intersection of software engineering, infrastructure, and deployment.
 
 > *Continuously learning, evolving, improving, and building.*
 
